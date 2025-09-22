@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    font-family: "Montserrat", sans-serif;
+}
+
+
+nav {
+    padding: 16px 8px;
+    
+}
+
+.logo {
+    width: 27px;
+    height: 9px;
+    border-radius: 8px;
+    background-image: linear-gradient(to right, #E537B9, #C040DF);
+    margin-bottom: 4px;
+}
+
+.title {
+    font-size: 23px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    line-height: 24px;
+    color: #292B2E;
+}
+
+#feed {
+    padding: 20px 8px;
+}
+
+h5 {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 32px;
+    color: #252B42;
+}
+
+p {
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 400;
+    color: #858585;
+}
+
+.carousel-img {
+    object-fit: cover;
+    height: 500px;
+    border-radius: 8px;
+}
+
+.carousel-heading {
+    font-size: 18px;
+    font-weight: 700;
+
+}
+
+.authNameDate {
+    font-size: 14px;
+    font-weight: 600;
+    color: #586069;
+}
