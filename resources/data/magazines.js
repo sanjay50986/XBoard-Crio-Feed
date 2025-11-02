@@ -1,6 +1,6 @@
 magazines = [
   "https://flipboard.com/@thenewsdesk/business-nbfr4cs7z.rss",
-  "https://flipboard.com/@dfletcher/india-tech-b2meqpd6z.rss",
+  "https://flipboard.com/@thenewsdesk/politics-9rga37brz.rss",
   "https://flipboard.com/@thehindu/sportstarlive-rj3ttinvz.rss"
 ]
 
